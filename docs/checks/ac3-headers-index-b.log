@@ -1,0 +1,18 @@
+# evidence: ac3-headers-index-b
+# command: docker exec wb-ac-curl curl -sS -I http://wb-ac-api-b:8080/
+# capture-time: 2026-12-14T02:09:01.542Z
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 14 Dec 2026 02:09:01 GMT
+Content-Type: text/html
+Content-Length: 527
+Last-Modified: Mon, 14 Dec 2026 02:08:32 GMT
+Connection: keep-alive
+ETag: "6b1f4fa0-20f"
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api-beta.example.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+X-Frame-Options: DENY
+Cache-Control: no-cache
+Accept-Ranges: bytes

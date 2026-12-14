@@ -1,0 +1,12 @@
+# evidence: ac4-config-whitelist
+# command: docker run --rm -e APP_API_BASE="https://api.example.com/v1?tenant=acme&trace=1" -e APP_BASE_PATH=/workbench -e APP_IDLE_TIMEOUT_MINUTES=45 -e APP_TELEMETRY_ENABLED=true -e APP_SECRET=... -e AWS_ACCESS_KEY_ID=... -e APP_INTERNAL_TOKEN=... IMAGE cat /usr/share/nginx/html/config.js
+# capture-time: 2026-12-14T02:09:03.004Z
+
+[entrypoint] config.js ready (apiBase=https://api.example.com/v1?tenant=acme&trace=1 basePath=/workbench idle=45m telemetry=true)
+/* Generated at container start from the environment whitelist. */
+window.__APP_CONFIG__ = Object.freeze({
+  "apiBase": "https://api.example.com/v1?tenant=acme\u0026trace=1",
+  "basePath": "/workbench",
+  "idleTimeoutMinutes": 45,
+  "telemetryEnabled": true
+});

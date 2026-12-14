@@ -1,0 +1,37 @@
+# runtime verification summary
+# image: workbench-shell:verify
+# build-time: 2026-12-14T02:07:36.243Z
+# assertions: 32
+
+# assertion: AC1 docker build exits 0 -> PASS
+# assertion: AC1 image size <= 60 MB -> PASS
+# assertion: AC1 container runs as non-root uid 101 -> PASS
+# assertion: AC1 build version injected into bundle and labels -> PASS
+# assertion: AC2 config.js A carries first API base -> PASS
+# assertion: AC2 config.js B carries second API base -> PASS
+# assertion: AC2 same image, different config.js content -> PASS
+# assertion: AC3 CSP default-src self -> PASS
+# assertion: AC3 CSP connect-src includes API origin A -> PASS
+# assertion: AC3 CSP connect-src follows API origin B -> PASS
+# assertion: AC3 X-Content-Type-Options nosniff -> PASS
+# assertion: AC3 Referrer-Policy strict-origin-when-cross-origin -> PASS
+# assertion: AC3 X-Frame-Options DENY -> PASS
+# assertion: AC3 index.html no-cache -> PASS
+# assertion: AC3 config.js no-cache -> PASS
+# assertion: AC3 hashed asset immutable cache -> PASS
+# assertion: AC3 gzip enabled for JS -> PASS
+# assertion: AC3 SPA fallback serves entry document -> PASS
+# assertion: AC4 exactly the four whitelisted keys -> PASS
+# assertion: AC4 config.js keeps the full API base -> PASS
+# assertion: AC4 ampersand is JSON-escaped in the emitted file -> PASS
+# assertion: AC4 APP_SECRET value absent -> PASS
+# assertion: AC4 AWS_ACCESS_KEY_ID value absent -> PASS
+# assertion: AC4 APP_INTERNAL_TOKEN value absent -> PASS
+# assertion: AC4 APP_SECRET key absent -> PASS
+# assertion: AC4 hostile API value rejected from config.js -> PASS
+# assertion: AC4 hostile API value rejected from CSP -> PASS
+# assertion: AC2 APP_BASE_PATH exposed in config and served under prefix -> PASS
+# assertion: AC3 API_UPSTREAM proxies /api -> PASS
+# assertion: AC3 /api returns 404 without upstream -> PASS
+# assertion: AC5 size check passes for the real build -> PASS
+# assertion: AC5 size check exits non-zero when over budget -> PASS

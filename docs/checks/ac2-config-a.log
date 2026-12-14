@@ -1,0 +1,12 @@
+# evidence: ac2-config-a
+# command: docker exec wb-ac-curl curl -sS http://wb-ac-api-a:8080/config.js
+# note: exit=0
+# capture-time: 2026-12-14T02:08:59.183Z
+
+/* Generated at container start from the environment whitelist. */
+window.__APP_CONFIG__ = Object.freeze({
+  "apiBase": "https://api.example.com",
+  "basePath": "/",
+  "idleTimeoutMinutes": 30,
+  "telemetryEnabled": false
+});

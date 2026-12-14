@@ -1,0 +1,7 @@
+# evidence: ac1-build-info
+# command: docker inspect workbench-shell:verify --format '<version> <created>' && docker run --rm workbench-shell:verify sh -c 'grep -ho "1.0.0" /usr/share/nginx/html/assets/*.js | head -1'
+# capture-time: 2026-12-14T02:08:47.283Z
+
+labels: 1.0.0 2026-12-14T02:07:36.243Z
+bundle-version: [entrypoint] config.js ready (apiBase=<same-origin> basePath=/ idle=30m telemetry=false)
+1.0.0

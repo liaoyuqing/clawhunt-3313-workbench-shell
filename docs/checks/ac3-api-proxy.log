@@ -1,0 +1,6 @@
+# evidence: ac3-api-proxy
+# command: docker exec wb-ac-curl curl -sS http://wb-ac-proxy:8080/api/health
+# note: API_UPSTREAM set
+# capture-time: 2026-12-14T02:09:07.475Z
+
+{"ok":true,"path":"/api/health"}

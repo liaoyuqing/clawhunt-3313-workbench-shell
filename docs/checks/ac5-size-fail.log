@@ -1,0 +1,11 @@
+# evidence: ac5-size-fail
+# command: node scripts/make-big-fixture.mjs tmp/big-fixture && node scripts/check-bundle-size.mjs --dist tmp/big-fixture --limit-kb 350
+# note: exit=1
+# capture-time: 2026-12-14T02:09:09.558Z
+
+[fixture] synthetic oversize dist written to tmp\big-fixture
+[size] first-screen JavaScript (gzip, level 9)
+  assets/big-entry.js                             682.8 KB raw    514.3 KB gzip
+  config.js                                         0.0 KB raw      0.0 KB gzip
+[size] total 514.4 KB / limit 350 KB -> FAIL
+

@@ -1,0 +1,27 @@
+# CI stage contract (CI-agnostic).
+# .github/workflows/ci.yml is the executable GitHub Actions implementation and
+# must keep exactly this order. Any other runner only has to execute the same
+# eight stages. Image size is checked inside the docker stage.
+version: 1
+name: workbench-shell
+
+stages:
+  - name: install
+    command: npm ci --no-audit --no-fund
+  - name: lint
+    command: npm run lint
+  - name: typecheck
+    command: npm run typecheck
+  - name: unit
+    command: npm run test
+  - name: build
+    command: npm run build
+  - name: size
+    command: npm run size
+  - name: e2e
+    command: npx playwright install --with-deps chromium && npm run test:e2e
+  - name: docker
+    command: >-
+      docker build --build-arg APP_VERSION=1.0.0 --build-arg BUILD_TIME=<ci-build-time>
+      -t workbench-shell:ci . && docker run --rm workbench-shell:ci id
+    imageSizeLimitMb: 60

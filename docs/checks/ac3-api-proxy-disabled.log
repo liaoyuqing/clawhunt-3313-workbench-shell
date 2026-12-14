@@ -1,0 +1,6 @@
+# evidence: ac3-api-proxy-disabled
+# command: docker exec wb-ac-curl curl -sS -o /dev/null -w %{http_code} http://wb-ac-api-a:8080/api/health (status only)
+# note: API_UPSTREAM unset
+# capture-time: 2026-12-14T02:09:07.477Z
+
+404

@@ -1,0 +1,20 @@
+# evidence: ac2-config-diff
+# command: diff <(curl -s http://wb-ac-api-a:8080/config.js) <(curl -s http://wb-ac-api-b:8080/config.js)
+# capture-time: 2026-12-14T02:08:59.185Z
+
+--- api-a/config.js
+/* Generated at container start from the environment whitelist. */
+window.__APP_CONFIG__ = Object.freeze({
+  "apiBase": "https://api.example.com",
+  "basePath": "/",
+  "idleTimeoutMinutes": 30,
+  "telemetryEnabled": false
+});
++++ api-b/config.js
+/* Generated at container start from the environment whitelist. */
+window.__APP_CONFIG__ = Object.freeze({
+  "apiBase": "https://api-beta.example.net",
+  "basePath": "/",
+  "idleTimeoutMinutes": 30,
+  "telemetryEnabled": false
+});

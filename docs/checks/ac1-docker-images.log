@@ -1,0 +1,5 @@
+# evidence: ac1-docker-images
+# command: docker images workbench-shell:verify --format "{{.Repository}}:{{.Tag}} {{.ID}} {{.Size}}"
+# capture-time: 2026-12-14T02:08:41.515Z
+
+workbench-shell:verify 81e24743ae3f 20.4MB

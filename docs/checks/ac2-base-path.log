@@ -1,0 +1,12 @@
+# evidence: ac2-base-path
+# command: docker exec wb-ac-curl curl -sS http://wb-ac-basepath:8080/workbench/config.js
+# note: APP_BASE_PATH=/workbench
+# capture-time: 2026-12-14T02:09:06.054Z
+
+/* Generated at container start from the environment whitelist. */
+window.__APP_CONFIG__ = Object.freeze({
+  "apiBase": "",
+  "basePath": "/workbench",
+  "idleTimeoutMinutes": 30,
+  "telemetryEnabled": false
+});

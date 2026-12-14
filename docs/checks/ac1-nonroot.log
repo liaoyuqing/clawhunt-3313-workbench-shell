@@ -1,0 +1,6 @@
+# evidence: ac1-nonroot
+# command: docker run --rm workbench-shell:verify id
+# capture-time: 2026-12-14T02:08:44.227Z
+
+[entrypoint] config.js ready (apiBase=<same-origin> basePath=/ idle=30m telemetry=false)
+uid=101(nginx) gid=101(nginx) groups=101(nginx)

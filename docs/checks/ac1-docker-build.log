@@ -1,0 +1,35 @@
+# evidence: ac1-docker-build
+# command: docker build --progress=plain --build-arg APP_VERSION=1.0.0 --build-arg BUILD_TIME=2026-12-14T02:07:36.243Z -t workbench-shell:verify .
+# note: exit=0
+# capture-time: 2026-12-14T02:08:40.993Z
+
+#18 42.87 [2mdist/[22m[32mindex.html                 [39m[1m[2m  0.53 kB[22m[1m[22m[2m │ gzip:  0.36 kB[22m
+#18 42.87 [2mdist/[22m[2massets/[22m[35mindex-mpHe-WYA.css  [39m[1m[2m 74.11 kB[22m[1m[22m[2m │ gzip:  8.24 kB[22m
+#18 42.87 [2mdist/[22m[2massets/[22m[36mindex-D5y6NMCo.js   [39m[1m[2m228.87 kB[22m[1m[22m[2m │ gzip: 76.00 kB[22m
+#18 42.88 [32m✓ built in 40.96s[39m
+#18 43.49 [size] first-screen JavaScript (gzip, level 9)
+#18 43.49   assets/index-D5y6NMCo.js                        223.5 KB raw     74.1 KB gzip
+#18 43.49   config.js                                         0.2 KB raw      0.2 KB gzip
+#18 43.49 [size] total 74.3 KB / limit 350 KB -> PASS
+#18 DONE 43.7s
+#19 [runtime 3/6] COPY --from=build /app/dist /usr/share/nginx/html
+#19 DONE 0.3s
+#20 [runtime 4/6] COPY deploy/nginx.conf /etc/nginx/nginx.conf
+#20 DONE 0.3s
+#21 [runtime 5/6] COPY deploy/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
+#21 DONE 0.1s
+#22 [runtime 6/6] RUN chmod 0755 /usr/local/bin/docker-entrypoint.sh  && chown -R 101:101 /usr/share/nginx/html /etc/nginx/conf.d /var/cache/nginx
+#22 DONE 1.3s
+#23 exporting to image
+#23 exporting layers
+#23 exporting layers 1.7s done
+#23 exporting manifest sha256:269d7ce3af8e25a3c316d0bdf7d24b58072146fa20b41852f2c119cb017751ea 0.1s done
+#23 exporting config sha256:2963311a3fa326773ea919ba3352515f35ce6c937aaa5c6cd0ec0ad4e6c6ea82 0.0s done
+#23 exporting attestation manifest sha256:9cac4162bd51d7e33807b82a220c0ba301fd97debb0ac14dfd4c4e490d0791ce 0.1s done
+#23 exporting manifest list sha256:81e24743ae3f6509941c1f896363ea160e0566ec38b1fbc62dde34a12e750ebb 0.0s done
+#23 naming to docker.io/library/workbench-shell:verify
+#23 naming to docker.io/library/workbench-shell:verify done
+#23 unpacking to docker.io/library/workbench-shell:verify
+#23 unpacking to docker.io/library/workbench-shell:verify 0.3s done
+#23 DONE 2.4s
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/irz2sfcq9mf881ortsvooqlci
